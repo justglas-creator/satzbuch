@@ -324,7 +324,7 @@ function demoData(){
 }
 let DEMO=null;
 const realW=()=>Object.values(S.workouts).sort((a,b)=>b.startedAt-a.startedAt);
-const isDemo=()=>!Object.keys(S.workouts).length;
+const isDemo=()=>false;
 const W=()=>isDemo()?(DEMO||(DEMO=demoData())):realW();
 function lastSets(exId){const skip=S.active&&S.active.editOf;for(const w of realW()){if(w.id===skip)continue;const it=w.items.find(i=>i.exId===exId);if(it)return it.sets}return null}
 function sessions(exId,list){const out=[];for(const w of list){const sets=[];w.items.forEach(i=>{if(i.exId===exId)sets.push(...i.sets)});if(sets.length)out.push({w,sets})}return out.sort((a,b)=>a.w.startedAt-b.w.startedAt)}
@@ -650,7 +650,7 @@ loadLocal();
 if(!window.claude){const sd=S.settings.seeded||[];let ch=0;for(const p of PLANS)if(!sd.includes(p.id)){if(!S.templates[p.id])put('templates',p.id,{id:p.id,name:p.name,items:p.items.map(([exId,sets,reps,rest])=>({exId,sets,reps,rest}))});sd.push(p.id);ch=1}if(ch){S.settings.seeded=sd;saveSettings()}}
 fromHash();setMode('local');$('#sync').textContent='Verbinde …';render();
 const failT=setTimeout(()=>{if(S.mode!=='cloud')setMode('local')},10000);
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!rl&&!S.active){rl=true;location.reload()}})}
 connect().then(()=>{if(S.mode==='cloud')clearTimeout(failT)});
 }
 </script>
