@@ -361,9 +361,10 @@ function vTraining(){
   const mine=Object.values(S.templates).sort((a,b)=>a.name.localeCompare(b.name,'de'));
   const tl=(t,attr,badge)=>`<div class="card tpl"><div class="grow"><b>${esc(t.name)}${badge?' <span class="badge">'+badge+'</span>':''}</b><span>${t.items.map(i=>esc(ex(i.exId).n)).join(', ')}</span></div><button class="btn p" ${attr}>Start</button></div>`;
   let body=(demo?`<div class="demo">Die Werte oben sind Beispieldaten. Sie verschwinden, sobald du dein erstes Training abschließt.</div>`:'')+
-  `<div class="card"><button class="btn p full" data-a="start">${I.plus} Leeres Training starten</button></div>`;
+  '';
   if(mine.length)body+=`<h2>Meine Vorlagen</h2>`+mine.map(t=>tl(t,`data-a="start" data-t="${esc(t.id)}"`)).join('');
-  body+=`<h2>${mine.length?'Weitere Vorschläge':'Vorschläge zum Start'}</h2>`+SUG.map((t,i)=>tl({name:t.name,items:t.items.map(x=>({exId:x[0]}))},`data-a="start" data-s="${i}"`,'Vorschlag')).join('');
+  else body+=`<p class="empty">Noch keine Vorlagen. Lege unter <b>Vorlagen</b> deinen ersten Plan an.</p>`;
+  body+=`<div style="text-align:center;margin-top:14px"><button class="btn" style="background:transparent;border-color:transparent;color:var(--mute);font-weight:500" data-a="start">${I.plus} Freies Training ohne Vorlage</button></div>`;
   const last=realW()[0];
   if(last)body+=`<h2>Zuletzt</h2>`+histCard(last);
   return [hero,body];
@@ -457,8 +458,7 @@ function vTemplates(){
   const hero=`<h1>Vorlagen</h1><p class="sub">Deine Trainingspläne – mit einem Tipp gestartet</p>`;
   const card=(t,acts)=>`<div class="card"><div class="tpl"><div class="grow"><b>${esc(t.name)}</b><span>${t.items.length} Übungen · ${t.items.reduce((a,i)=>a+(+i.sets||0),0)} Sätze</span></div>${acts}</div><div class="small mute" style="margin-top:8px">${t.items.map(i=>esc(ex(i.exId).n)+' '+esc(i.sets)+'×'+esc(i.reps||'')+(i.rest?' ('+clock(i.rest*1000)+')':'')).join(' · ')}</div></div>`;
   let body=`<div class="card"><button class="btn p full" data-a="tnew">${I.plus} Neue Vorlage</button></div>`;
-  body+=mine.length?'<h2>Meine Vorlagen</h2>'+mine.map(t=>card(t,`<button class="btn" data-a="tedit" data-v="${esc(t.id)}">Bearbeiten</button><button class="btn p" data-a="start" data-t="${esc(t.id)}">Start</button>`)).join(''):'<p class="empty">Noch keine eigenen Vorlagen. Übernimm einen Vorschlag oder lege eine neue an.</p>';
-  body+='<h2>Vorschläge</h2>'+SUG.map((t,i)=>card({name:t.name,items:t.items.map(x=>({exId:x[0],sets:x[1],reps:x[2]}))},`<button class="btn" data-a="tadopt" data-v="${i}">Übernehmen</button>`)).join('');
+  body+=mine.length?'<h2>Meine Vorlagen</h2>'+mine.map(t=>card(t,`<button class="btn" data-a="tedit" data-v="${esc(t.id)}">Bearbeiten</button><button class="btn p" data-a="start" data-t="${esc(t.id)}">Start</button>`)).join(''):'<p class="empty">Noch keine eigenen Vorlagen.</p>';
   return [hero,body];
 }
 function vLibrary(){
