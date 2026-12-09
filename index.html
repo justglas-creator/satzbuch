@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Satzbuch</title>
 <meta name="claude:search" content="Satzbuch ist ein Trainingstagebuch fürs Fitnessstudio: Übungen, Sätze, Gewicht, Wiederholungen und RPE eintragen, mit Pausentimer, Vorlagen, Verlauf, Rekorden, Scheibenrechner und Fortschrittsdiagrammen. Kräftiges blaues Kopfband, Farben von Hantelscheiben, mobil zuerst wie eine native Workout-Tracker-App. Auch bekannt als Gym Tracker, Workout Log oder Krafttraining-Logbuch.">
-<meta name="theme-color" content="#eef0f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#05070c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e8e9ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Satzbuch">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -22,9 +22,9 @@
    COLOUR system blue accent, soft blue/teal/rose light behind glass, yellow for records, red for the rest timer
    TYPE the system SF Pro stack, tabular figures, heavy large titles like iOS
    LAYOUT one column up to 760px, large title, floating glass tab bar, round + button bottom right */
-:root{color-scheme:light dark;--gold:#8a6500;--bg:#eef0f6;--ink:#0b0c10;--mute:#6e6e76;--line:rgba(60,60,67,.14);--soft:rgba(118,118,128,.12);--card:rgba(255,255,255,.62);--card2:rgba(255,255,255,.86);--hair:rgba(255,255,255,.85);--blue:#007aff;--bluei:#007aff;--red:#ff3b30;--yel:#ffcc00;--grn:#34c759;--done:rgba(0,122,255,.1);--hl:rgba(255,255,255,.9);--sh:0 1px 0 var(--hl) inset,0 10px 30px -12px rgba(15,20,40,.25);--ease:cubic-bezier(.2,.9,.25,1.05);--blur:blur(26px) saturate(185%);--g1:rgba(0,122,255,.30);--g2:rgba(255,55,130,.20);--g3:rgba(48,209,200,.22);--g4:rgba(255,159,10,.18)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--gold:#ffd60a;--bg:#05070c;--ink:#f5f5f7;--mute:#98989f;--line:rgba(255,255,255,.1);--soft:rgba(118,118,128,.24);--card:rgba(36,38,48,.5);--card2:rgba(30,32,42,.82);--hair:rgba(255,255,255,.12);--blue:#0a84ff;--bluei:#0a84ff;--red:#ff453a;--grn:#30d158;--done:rgba(10,132,255,.18);--hl:rgba(255,255,255,.08);--g1:rgba(10,132,255,.38);--g2:rgba(191,90,242,.30);--g3:rgba(48,180,200,.20);--g4:rgba(10,132,255,.22)}}
-:root[data-theme=dark]{color-scheme:dark;--gold:#ffd60a;--bg:#05070c;--ink:#f5f5f7;--mute:#98989f;--line:rgba(255,255,255,.1);--soft:rgba(118,118,128,.24);--card:rgba(36,38,48,.5);--card2:rgba(30,32,42,.82);--hair:rgba(255,255,255,.12);--blue:#0a84ff;--bluei:#0a84ff;--red:#ff453a;--grn:#30d158;--done:rgba(10,132,255,.18);--hl:rgba(255,255,255,.08);--g1:rgba(10,132,255,.38);--g2:rgba(191,90,242,.30);--g3:rgba(48,180,200,.20);--g4:rgba(10,132,255,.22)}
+:root{color-scheme:light dark;--gold:#8a6500;--bg:#e8e9ed;--ink:#1c1c1e;--mute:#6a6b71;--line:rgba(60,60,67,.13);--soft:rgba(120,120,128,.13);--card:rgba(255,255,255,.42);--card2:rgba(248,248,250,.74);--hair:rgba(255,255,255,.78);--blue:#5ac8fa;--bluei:#1588c7;--red:#ff3b30;--yel:#ffcc00;--grn:#34c759;--done:rgba(90,200,250,.16);--hl:rgba(255,255,255,.95);--sh:0 1px 0 var(--hl) inset,0 -1px 0 rgba(0,0,0,.03) inset,0 10px 30px -14px rgba(20,22,30,.28);--ease:cubic-bezier(.2,.9,.25,1.05);--blur:blur(28px) saturate(170%);--g1:rgba(90,200,250,.30);--g2:rgba(150,152,162,.32);--g3:rgba(190,192,200,.45);--g4:rgba(90,200,250,.18);--tint:rgba(90,200,250,.30);--icon:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--gold:#ffd60a;--bg:#0d0e11;--ink:#f2f2f4;--mute:#9a9aa1;--line:rgba(255,255,255,.09);--soft:rgba(140,140,150,.18);--card:rgba(70,72,80,.30);--card2:rgba(46,48,54,.72);--hair:rgba(255,255,255,.14);--blue:#64d2ff;--bluei:#86dcff;--red:#ff453a;--grn:#30d158;--done:rgba(100,210,255,.14);--hl:rgba(255,255,255,.12);--g1:rgba(100,210,255,.20);--g2:rgba(150,150,160,.16);--g3:rgba(95,97,106,.30);--g4:rgba(100,210,255,.10);--tint:rgba(100,210,255,.22);--icon:#fff}}
+:root[data-theme=dark]{color-scheme:dark;--gold:#ffd60a;--bg:#0d0e11;--ink:#f2f2f4;--mute:#9a9aa1;--line:rgba(255,255,255,.09);--soft:rgba(140,140,150,.18);--card:rgba(70,72,80,.30);--card2:rgba(46,48,54,.72);--hair:rgba(255,255,255,.14);--blue:#64d2ff;--bluei:#86dcff;--red:#ff453a;--grn:#30d158;--done:rgba(100,210,255,.14);--hl:rgba(255,255,255,.12);--g1:rgba(100,210,255,.20);--g2:rgba(150,150,160,.16);--g3:rgba(95,97,106,.30);--g4:rgba(100,210,255,.10);--tint:rgba(100,210,255,.22);--icon:#fff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -188,6 +188,38 @@ table.t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums
 .plates svg{width:100%;height:150px;display:block}
 .enter{animation:enter .42s var(--ease) both}
 @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* round 2: grey glass, light-blue accent, translucent icons */
+.ib svg,nav.tabs button svg,.btn svg,.li>svg{opacity:.72}
+.bar .ib{color:var(--ink)}
+.btn{background:var(--card);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--hair);box-shadow:var(--sh)}
+.btn.p,.btn.w{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0)),var(--tint);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);color:var(--bluei);border:1px solid color-mix(in srgb,var(--blue) 45%,var(--hair));box-shadow:0 1px 0 var(--hl) inset,0 8px 22px -12px color-mix(in srgb,var(--blue) 80%,transparent)}
+.btn.g{color:var(--red)}
+.exfoot .btn{background:var(--soft);border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ex .ib{background:var(--soft);margin-left:4px;width:34px;height:34px}
+.ex .ib:disabled{background:transparent}
+.ex .ib svg{width:17px;height:17px}
+.chk{background:var(--soft);border:1px solid var(--hair)}
+.dn .chk{background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0)),color-mix(in srgb,var(--blue) 75%,transparent);border-color:color-mix(in srgb,var(--blue) 60%,#fff);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 6px 14px -6px color-mix(in srgb,var(--blue) 90%,transparent)}
+.dn .chk svg{opacity:.95}
+.heat i.on{background:color-mix(in srgb,var(--blue) 80%,transparent);box-shadow:0 1px 0 rgba(255,255,255,.4) inset}
+.heat i.today{box-shadow:0 0 0 2px var(--blue) inset}
+.chip.on{background:var(--tint);color:var(--bluei);box-shadow:0 0 0 1px color-mix(in srgb,var(--blue) 50%,transparent) inset}
+nav.tabs button.on{color:var(--bluei);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0)),var(--tint);box-shadow:0 1px 0 var(--hl) inset}
+nav.tabs button.on svg{opacity:.9}
+#fab{background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,.05)),color-mix(in srgb,var(--blue) 62%,transparent);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.6);color:#fff;box-shadow:0 1px 1px rgba(255,255,255,.7) inset,0 -2px 6px rgba(0,0,0,.06) inset,0 14px 30px -10px color-mix(in srgb,var(--blue) 75%,transparent)}
+#fab svg{opacity:.92;filter:drop-shadow(0 1px 2px rgba(0,40,80,.35))}
+#timer .in{background:var(--card2);color:var(--ink);border:1px solid var(--hair);box-shadow:var(--sh),0 14px 34px -12px rgba(0,0,0,.35)}
+#timer .pg{top:0;height:auto;background:var(--tint);z-index:-1;transition:width .25s linear}
+#timer .in>*{position:relative}
+#timer .in>.pg{position:absolute}
+#timer button{background:var(--soft);color:var(--ink)}
+#timer button[data-a=tskip]{background:var(--tint);color:var(--bluei)}
+#timer.over .in{background:var(--card2)}
+#timer.over .t{color:var(--bluei)}
+.hbar .tr i,.vbars i.cur{background:color-mix(in srgb,var(--blue) 85%,transparent)}
+.vbars i{background:color-mix(in srgb,var(--mute) 35%,transparent)}
+.seg button.on{color:var(--bluei)}
+.stats div,.kpis div,.card,.heat{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,0) 60%),var(--card)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (max-width:520px){.sets .prev{font-size:13px}.stats b{font-size:24px}.hbar{grid-template-columns:6.2em minmax(0,1fr) 3em}}
 @media (max-width:400px){.sets th.pv,.sets td.pv{display:none}.stats{gap:8px}.stats div{padding:10px 11px}.stats b{font-size:22px}}
