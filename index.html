@@ -75,6 +75,8 @@ main{padding-bottom:calc(190px + env(safe-area-inset-bottom))}
 .heat i.fut{background:transparent}
 .hcap{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:8px 6px 0}
 .tpl{display:flex;align-items:center;gap:12px}
+.tap{cursor:pointer;transition:transform .2s var(--ease)}
+.tap:active{transform:scale(.985)}
 .tpl .grow b{display:block;font-weight:600;font-size:17px}
 .tpl .grow>span{font-size:14px;color:var(--mute);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .badge{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--mute);white-space:nowrap}
@@ -418,7 +420,7 @@ function vTraining(){
   const h=heatmap(),st=weekStats(),demo=isDemo();
   const hero=`<h1>Bereit fürs Training?</h1><div class="stats"><div><b>${st.n}</b><span>diese Woche</span></div><div><b>${st.streak} Wo.</b><span>Serie</span></div><div><b>${fbig(toU(st.v))}</b><span>${U()} pro Woche</span></div></div>${h.html}`;
   const mine=Object.values(S.templates).sort((a,b)=>a.name.localeCompare(b.name,'de'));
-  const tl=(t,attr,badge)=>`<div class="card tpl"><div class="grow"><b>${esc(t.name)}${badge?' <span class="badge">'+badge+'</span>':''}</b><span>${t.items.map(i=>esc(ex(i.exId).n)).join(', ')}</span></div><button class="btn p" ${attr}>Start</button></div>`;
+  const tl=(t,attr,badge)=>`<div class="card tpl tap"${t.id?` data-a="tedit" data-v="${esc(t.id)}" role="button" tabindex="0" aria-label="${esc(t.name)} bearbeiten"`:''}><div class="grow"><b>${esc(t.name)}${badge?' <span class="badge">'+badge+'</span>':''}</b><span>${t.items.map(i=>esc(ex(i.exId).n)).join(', ')}</span></div><button class="btn p" ${attr}>Start</button></div>`;
   let body=(demo?`<div class="demo">Die Werte oben sind Beispieldaten. Sie verschwinden, sobald du dein erstes Training abschließt.</div>`:'')+
   '';
   if(mine.length)body+=`<h2>Meine Vorlagen</h2>`+mine.map(t=>tl(t,`data-a="start" data-t="${esc(t.id)}"`)).join('');
@@ -514,7 +516,7 @@ function drawChart(){
 function vTemplates(){
   const mine=Object.values(S.templates).sort((a,b)=>a.name.localeCompare(b.name,'de'));
   const hero=`<h1>Vorlagen</h1><p class="sub">Deine Trainingspläne – mit einem Tipp gestartet</p>`;
-  const card=(t,acts)=>`<div class="card"><div class="tpl"><div class="grow"><b>${esc(t.name)}</b><span>${t.items.length} Übungen · ${t.items.reduce((a,i)=>a+(+i.sets||0),0)} Sätze</span></div>${acts}</div><div class="small mute" style="margin-top:8px">${t.items.map(i=>esc(ex(i.exId).n)+' '+esc(i.sets)+'×'+esc(i.reps||'')+(i.rest?' ('+clock(i.rest*1000)+')':'')).join(' · ')}</div></div>`;
+  const card=(t,acts)=>`<div class="card tap"${t.id?` data-a="tedit" data-v="${esc(t.id)}"`:''}><div class="tpl"><div class="grow"><b>${esc(t.name)}</b><span>${t.items.length} Übungen · ${t.items.reduce((a,i)=>a+(+i.sets||0),0)} Sätze</span></div>${acts}</div><div class="small mute" style="margin-top:8px">${t.items.map(i=>esc(ex(i.exId).n)+' '+esc(i.sets)+'×'+esc(i.reps||'')+(i.rest?' ('+clock(i.rest*1000)+')':'')).join(' · ')}</div></div>`;
   let body=`<div class="card"><button class="btn p full" data-a="tnew">${I.plus} Neue Vorlage</button></div>`;
   body+=mine.length?'<h2>Meine Vorlagen</h2>'+mine.map(t=>card(t,`<button class="btn" data-a="tedit" data-v="${esc(t.id)}">Bearbeiten</button><button class="btn p" data-a="start" data-t="${esc(t.id)}">Start</button>`)).join(''):'<p class="empty">Noch keine eigenen Vorlagen.</p>';
   return [hero,body];
