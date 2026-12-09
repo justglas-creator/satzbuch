@@ -196,11 +196,11 @@ table.t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums
 {
 // ---------- data ----------
 const EXS=[['bp','Bankdrücken','Brust','wr','Langhantel'],['ibp','Schrägbankdrücken','Brust','wr','Langhantel'],['dbp','Kurzhantel-Bankdrücken','Brust','wr','Kurzhantel'],['idbp','Kurzhantel-Schrägbankdrücken','Brust','wr','Kurzhantel'],['fly','Butterfly','Brust','wr','Maschine'],['cfly','Cable Crossover','Brust','wr','Kabel'],['dip','Dips','Brust','bw','Körpergewicht'],['push','Liegestütze','Brust','bw','Körpergewicht'],
-['dl','Kreuzheben','Rücken','wr','Langhantel'],['pu','Klimmzüge','Rücken','bw','Körpergewicht'],['lat','Latziehen','Rücken','wr','Kabel'],['row','Langhantelrudern','Rücken','wr','Langhantel'],['dbrow','Kurzhantelrudern einarmig','Rücken','wr','Kurzhantel'],['crow','Rudern am Kabel sitzend','Rücken','wr','Kabel'],['tbar','T-Bar-Rudern','Rücken','wr','Maschine'],['hyp','Hyperextensions','Rücken','bw','Körpergewicht'],
-['sq','Kniebeugen','Beine','wr','Langhantel'],['fsq','Frontkniebeugen','Beine','wr','Langhantel'],['lp','Beinpresse','Beine','wr','Maschine'],['rdl','Rumänisches Kreuzheben','Beine','wr','Langhantel'],['bss','Bulgarian Split Squats','Beine','wr','Kurzhantel'],['lunge','Ausfallschritte','Beine','wr','Kurzhantel'],['lext','Beinstrecker','Beine','wr','Maschine'],['lcurl','Beinbeuger','Beine','wr','Maschine'],['ht','Hip Thrust','Beine','wr','Langhantel'],['calf','Wadenheben stehend','Beine','wr','Maschine'],['scalf','Wadenheben sitzend','Beine','wr','Maschine'],
-['ohp','Schulterdrücken','Schultern','wr','Langhantel'],['dbohp','Kurzhantel-Schulterdrücken','Schultern','wr','Kurzhantel'],['latr','Seitheben','Schultern','wr','Kurzhantel'],['clat','Seitheben am Kabel','Schultern','wr','Kabel'],['rfly','Reverse Butterfly','Schultern','wr','Maschine'],['face','Face Pulls','Schultern','wr','Kabel'],['arn','Arnold Press','Schultern','wr','Kurzhantel'],
-['bbc','Langhantel-Curls','Bizeps','wr','Langhantel'],['dbc','Kurzhantel-Curls','Bizeps','wr','Kurzhantel'],['ham','Hammer Curls','Bizeps','wr','Kurzhantel'],['prc','Scott-Curls','Bizeps','wr','SZ-Stange'],
-['tpd','Trizepsdrücken am Kabel','Trizeps','wr','Kabel'],['sk','French Press','Trizeps','wr','SZ-Stange'],['oht','Trizepsstrecken über Kopf','Trizeps','wr','Kabel'],['cgb','Enges Bankdrücken','Trizeps','wr','Langhantel'],
+['dl','Kreuzheben','Rücken','wr','Langhantel'],['pu','Klimmzüge','Rücken','bw','Körpergewicht'],['lat','Latziehen','Rücken','wr','Kabel'],['row','Langhantelrudern','Rücken','wr','Langhantel'],['dbrow','Kurzhantelrudern einarmig','Rücken','wr','Kurzhantel'],['crow','Rudern am Kabel sitzend','Rücken','wr','Kabel'],['tbar','T-Bar-Rudern','Rücken','wr','Maschine'],['hyp','Hyperextensions','Rücken','bw','Körpergewicht'],['ulat','Einarmiger Latzug Maschine','Rücken','wr','Maschine'],['nlat','Latzug eng Maschine','Rücken','wr','Maschine'],
+['sq','Kniebeugen','Beine','wr','Langhantel'],['fsq','Frontkniebeugen','Beine','wr','Langhantel'],['lp','Beinpresse','Beine','wr','Maschine'],['rdl','Rumänisches Kreuzheben','Beine','wr','Langhantel'],['bss','Bulgarian Split Squats','Beine','wr','Kurzhantel'],['lunge','Ausfallschritte','Beine','wr','Kurzhantel'],['lext','Beinstrecker','Beine','wr','Maschine'],['lcurl','Beinbeuger','Beine','wr','Maschine'],['ht','Hip Thrust','Beine','wr','Langhantel'],['calf','Wadenheben stehend','Beine','wr','Maschine'],['scalf','Wadenheben sitzend','Beine','wr','Maschine'],['box','Box Jumps','Beine','bw','Sonstiges'],['sled','Schlitten schieben (15 m)','Beine','bw','Sonstiges'],['chf','Kabel-Hüftbeugung','Beine','wr','Kabel'],
+['ohp','Schulterdrücken','Schultern','wr','Langhantel'],['dbohp','Kurzhantel-Schulterdrücken','Schultern','wr','Kurzhantel'],['latr','Seitheben','Schultern','wr','Kurzhantel'],['clat','Seitheben am Kabel','Schultern','wr','Kabel'],['rfly','Reverse Butterfly','Schultern','wr','Maschine'],['face','Face Pulls','Schultern','wr','Kabel'],['arn','Arnold Press','Schultern','wr','Kurzhantel'],['slatr','Seitheben KH sitzend, aufrecht','Schultern','wr','Kurzhantel'],
+['bbc','Langhantel-Curls','Bizeps','wr','Langhantel'],['dbc','Kurzhantel-Curls','Bizeps','wr','Kurzhantel'],['ham','Hammer Curls','Bizeps','wr','Kurzhantel'],['prc','Scott-Curls','Bizeps','wr','SZ-Stange'],['bayc','Bizeps am Kabel, gestreckt (Bayesian)','Bizeps','wr','Kabel'],
+['tpd','Trizepsdrücken am Kabel','Trizeps','wr','Kabel'],['sk','French Press','Trizeps','wr','SZ-Stange'],['oht','Trizeps über Kopf am Kabel (Seil)','Trizeps','wr','Kabel'],['cgb','Enges Bankdrücken','Trizeps','wr','Langhantel'],
 ['plank','Plank','Bauch','t','Körpergewicht'],['hlr','Beinheben hängend','Bauch','bw','Körpergewicht'],['ccr','Cable Crunch','Bauch','wr','Kabel'],['abw','Ab Wheel','Bauch','bw','Körpergewicht'],
 ['run','Laufband','Cardio','c','Maschine'],['rowm','Rudergerät','Cardio','c','Maschine'],['bike','Ergometer','Cardio','c','Maschine']];
 const GROUPS=['Brust','Rücken','Beine','Schultern','Bizeps','Trizeps','Bauch','Cardio'];
@@ -210,6 +210,9 @@ const SUG=[{name:'Push',items:[['bp',4,'6–8'],['idbp',3,'8–10'],['latr',3,'1
 {name:'Pull',items:[['dl',3,'5'],['pu',3,'6–10'],['row',3,'8–10'],['face',3,'15'],['dbc',3,'10–12']]},
 {name:'Beine',items:[['sq',4,'5–8'],['rdl',3,'8–10'],['lp',3,'10–12'],['lcurl',3,'12'],['calf',4,'12–15']]},
 {name:'Ganzkörper',items:[['sq',3,'5'],['bp',3,'5'],['row',3,'8'],['ohp',2,'8'],['plank',3,'60 s']]}];
+const PLANS=[{id:'plan-arme',name:'Arme',items:[['clat',3,'12–15',60],['bayc',3,'10–12',90],['oht',3,'10–12',90],['slatr',3,'12–15',60],['dbc',3,'8–12',90],['tpd',3,'10–12',60]]},
+{id:'plan-brust-ruecken',name:'Brust / Rücken',items:[['dip',3,'6–10',120],['ulat',3,'8–12',90],['fly',3,'10–15',90],['rfly',3,'12–15',60],['nlat',3,'8–12',90]]},
+{id:'plan-beine',name:'Beine',items:[['box',4,'3',90],['sled',4,'1',120],['bss',3,'8–12',120],['rdl',2,'6–8',120],['ht',2,'6–10',120],['lcurl',3,'8–12',90],['chf',3,'8–12',60],['calf',3,'8–12',60]]}];
 const TYPES=['N','W','D','F'],TNAME={N:'Normaler Satz',W:'Aufwärmsatz',D:'Dropsatz',F:'Bis zum Versagen'};
 const LS='satzbuch.v1';
 const S={workouts:{},templates:{},exercises:{},settings:{unit:'kg',rest:120,bar:20,sound:true},active:null,timer:null,dirty:{},mode:'local',view:'training',prog:{ex:null,m:'e'},lib:{q:'',g:''},pick:{q:'',g:'',ctx:''},tdraft:null};
@@ -452,7 +455,7 @@ function drawChart(){
 function vTemplates(){
   const mine=Object.values(S.templates).sort((a,b)=>a.name.localeCompare(b.name,'de'));
   const hero=`<h1>Vorlagen</h1><p class="sub">Deine Trainingspläne – mit einem Tipp gestartet</p>`;
-  const card=(t,acts)=>`<div class="card"><div class="tpl"><div class="grow"><b>${esc(t.name)}</b><span>${t.items.length} Übungen · ${t.items.reduce((a,i)=>a+(+i.sets||0),0)} Sätze</span></div>${acts}</div><div class="small mute" style="margin-top:8px">${t.items.map(i=>esc(ex(i.exId).n)+' '+esc(i.sets)+'×'+esc(i.reps||'')).join(' · ')}</div></div>`;
+  const card=(t,acts)=>`<div class="card"><div class="tpl"><div class="grow"><b>${esc(t.name)}</b><span>${t.items.length} Übungen · ${t.items.reduce((a,i)=>a+(+i.sets||0),0)} Sätze</span></div>${acts}</div><div class="small mute" style="margin-top:8px">${t.items.map(i=>esc(ex(i.exId).n)+' '+esc(i.sets)+'×'+esc(i.reps||'')+(i.rest?' ('+clock(i.rest*1000)+')':'')).join(' · ')}</div></div>`;
   let body=`<div class="card"><button class="btn p full" data-a="tnew">${I.plus} Neue Vorlage</button></div>`;
   body+=mine.length?'<h2>Meine Vorlagen</h2>'+mine.map(t=>card(t,`<button class="btn" data-a="tedit" data-v="${esc(t.id)}">Bearbeiten</button><button class="btn p" data-a="start" data-t="${esc(t.id)}">Start</button>`)).join(''):'<p class="empty">Noch keine eigenen Vorlagen. Übernimm einen Vorschlag oder lege eine neue an.</p>';
   body+='<h2>Vorschläge</h2>'+SUG.map((t,i)=>card({name:t.name,items:t.items.map(x=>({exId:x[0],sets:x[1],reps:x[2]}))},`<button class="btn" data-a="tadopt" data-v="${i}">Übernehmen</button>`)).join('');
@@ -489,7 +492,7 @@ function tplSheet(){
   const d=S.tdraft;
   sheet(`<div class="row"><h3 class="grow">${d.id&&S.templates[d.id]?'Vorlage bearbeiten':'Neue Vorlage'}</h3><button class="ib" data-a="close" aria-label="Schließen">${I.x}</button></div>
   <label class="l" for="tn">Name</label><input class="inp" id="tn" data-bind="tname" value="${esc(d.name)}" placeholder="z. B. Oberkörper A">
-  <div style="margin-top:12px">${d.items.map((it,i)=>`<div class="li"><div class="grow"><b>${esc(ex(it.exId).n)}</b></div><input class="inp" style="width:58px;text-align:center" data-bind="tsets" data-i="${i}" value="${esc(it.sets)}" inputmode="numeric" aria-label="Sätze"><span class="mute">×</span><input class="inp" style="width:80px;text-align:center" data-bind="treps" data-i="${i}" value="${esc(it.reps)}" aria-label="Wiederholungen"><button class="ib" data-a="tmv" data-i="${i}" aria-label="Nach oben"${i?'':' disabled'}>${I.up}</button><button class="ib" data-a="tdelex" data-i="${i}" aria-label="Entfernen">${I.x}</button></div>`).join('')||'<p class="mute">Noch keine Übungen.</p>'}</div>
+  <div style="margin-top:12px">${d.items.map((it,i)=>`<div class="li" style="flex-wrap:wrap;gap:8px"><div class="grow" style="flex-basis:100%"><b>${esc(ex(it.exId).n)}</b></div><input class="inp" style="width:58px;text-align:center" data-bind="tsets" data-i="${i}" value="${esc(it.sets)}" inputmode="numeric" aria-label="Sätze"><span class="mute">×</span><input class="inp" style="width:80px;text-align:center" data-bind="treps" data-i="${i}" value="${esc(it.reps)}" aria-label="Wiederholungen"><select class="inp" style="width:auto;flex:1;padding:0 6px" data-a2="trest" data-i="${i}" aria-label="Pause">${['',30,45,60,90,120,150,180,240,300].map(x=>`<option value="${x}"${String(it.rest??'')===String(x)?' selected':''}>${x===''?'Std.':clock(x*1000)}</option>`).join('')}</select><button class="ib" data-a="tmv" data-i="${i}" aria-label="Nach oben"${i?'':' disabled'}>${I.up}</button><button class="ib" data-a="tdelex" data-i="${i}" aria-label="Entfernen">${I.x}</button></div>`).join('')||'<p class="mute">Noch keine Übungen.</p>'}</div>
   <button class="btn full" style="margin-top:10px" data-a="pick" data-v="tpl">${I.plus} Übung hinzufügen</button>
   <div class="row" style="margin-top:16px">${d.id&&S.templates[d.id]?`<button class="btn" data-a="tdel" data-v="${esc(d.id)}" style="color:var(--red)">Löschen</button>`:''}<span class="grow"></span><button class="btn p" data-a="tsave">Speichern</button></div>`);
 }
@@ -531,7 +534,7 @@ function beep(){if(!S.settings.sound||!actx)return;try{[0,.25,.5].forEach((t,i)=
 function newItem(exId,sets,target){const n=Math.max(1,+sets||3);return{uid:uid(),exId,target:target||'',sets:Array.from({length:n},()=>({t:'N',w:null,r:null,rpe:null,done:false}))}}
 function startFrom(items,name){
   if(S.active){toast('Es läuft schon ein Training');S.view='training';render();return}
-  S.active={id:uid(),name:name||defaultName(),startedAt:Date.now(),note:'',items:items.map(i=>newItem(i.exId,i.sets,i.reps))};
+  S.active={id:uid(),name:name||defaultName(),startedAt:Date.now(),note:'',items:items.map(i=>{const n=newItem(i.exId,i.sets,i.reps);if(i.rest!=null&&i.rest!=='')n.rest=+i.rest;return n})};
   S.view='training';location.hash='training';saveActive(true);render();scrollTo(0,0);
 }
 function defaultName(){const h=new Date().getHours();return h<11?'Morgentraining':h<17?'Mittagstraining':'Abendtraining'}
@@ -596,7 +599,7 @@ const A={
   hopen:b=>{const w=W().find(x=>x.id===b.dataset.v);if(w)histSheet(w)},
   hdel:async b=>{const id=b.dataset.v;if(await ask('Training löschen?','Das kann nicht rückgängig gemacht werden.','Löschen',true)){put('workouts',id,null);closeSheet();render();toast('Gelöscht')}},
   hrepeat:b=>{const w=W().find(x=>x.id===b.dataset.v);closeSheet();startFrom(w.items.map(i=>({exId:i.exId,sets:i.sets.filter(work).length})),w.name)},
-  htpl:b=>{const w=W().find(x=>x.id===b.dataset.v);S.tdraft={id:uid(),name:w.name,items:w.items.map(i=>({exId:i.exId,sets:i.sets.filter(work).length,reps:String(i.sets.find(work)?.r??'')}))};tplSheet()},
+  htpl:b=>{const w=W().find(x=>x.id===b.dataset.v);S.tdraft={id:uid(),name:w.name,items:w.items.map((i,j)=>({exId:i.exId,sets:i.sets.filter(work).length,reps:String(i.sets.find(work)?.r??'')}))};tplSheet()},
   hedit:b=>{if(S.active){toast('Beende zuerst das laufende Training');return}const w=S.workouts[b.dataset.v];S.active={id:uid(),editOf:w.id,name:w.name,startedAt:w.startedAt,note:w.note||'',items:w.items.map(i=>({uid:uid(),exId:i.exId,note:i.note,sets:i.sets.map(s=>({...s,done:true}))}))};saveActive(true);closeSheet();S.view='training';location.hash='training';render();scrollTo(0,0)},
   tnew:()=>{S.tdraft={id:uid(),name:'',items:[]};tplSheet()},
   tedit:b=>{S.tdraft=JSON.parse(JSON.stringify(S.templates[b.dataset.v]));tplSheet()},
@@ -634,6 +637,7 @@ document.addEventListener('input',e=>{const t=e.target;
 });
 document.addEventListener('change',e=>{const t=e.target,k=t.dataset.a2;if(!k)return;
   if(k==='rest'){S.active.items[+t.dataset.i].rest=+t.value;saveActive()}
+  else if(k==='trest'){const v=t.value;S.tdraft.items[+t.dataset.i].rest=v===''?null:+v}
   else if(k==='progex'){S.prog.ex=t.value;render()}
   else if(k==='srest'){S.settings.rest=+t.value;saveSettings()}
   else if(k==='sbar'){S.settings.bar=+t.value;saveSettings()}});
@@ -642,7 +646,9 @@ const fromHash=()=>{const h=location.hash.slice(1);if(TABS.some(t=>t[0]===h))S.v
 addEventListener('hashchange',()=>{const v=S.view;fromHash();if(v!==S.view)render()});
 
 // ---------- boot ----------
-loadLocal();fromHash();setMode('local');$('#sync').textContent='Verbinde …';render();
+loadLocal();
+if(!window.claude){const sd=S.settings.seeded||[];let ch=0;for(const p of PLANS)if(!sd.includes(p.id)){if(!S.templates[p.id])put('templates',p.id,{id:p.id,name:p.name,items:p.items.map(([exId,sets,reps,rest])=>({exId,sets,reps,rest}))});sd.push(p.id);ch=1}if(ch){S.settings.seeded=sd;saveSettings()}}
+fromHash();setMode('local');$('#sync').textContent='Verbinde …';render();
 const failT=setTimeout(()=>{if(S.mode!=='cloud')setMode('local')},10000);
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 connect().then(()=>{if(S.mode==='cloud')clearTimeout(failT)});
