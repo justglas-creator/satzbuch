@@ -705,6 +705,7 @@ document.addEventListener('input',e=>{const t=e.target;
   else if(k==='pq'){S.pick.q=t.value;pickList()}
   else if(k==='tname')S.tdraft.name=t.value;else if(k==='tsets')S.tdraft.items[+t.dataset.i].sets=Math.max(1,Math.min(20,parseInt(t.value)||1));else if(k==='treps')S.tdraft.items[+t.dataset.i].reps=t.value;
 });
+document.addEventListener('focusin',e=>{const t=e.target;if(t.tagName==='INPUT'&&(t.dataset.f||t.dataset.bind==='tsets'||t.dataset.bind==='treps')&&t.value){const sel=()=>{try{t.setSelectionRange(0,t.value.length)}catch(x){t.select()}};sel();setTimeout(sel,0);t.addEventListener('mouseup',ev=>ev.preventDefault(),{once:true})}});
 document.addEventListener('change',e=>{const t=e.target,k=t.dataset.a2;if(!k)return;
   if(k==='rest'){S.active.items[+t.dataset.i].rest=+t.value;saveActive()}
   else if(k==='trest'){const v=t.value;S.tdraft.items[+t.dataset.i].rest=v===''?null:+v}
