@@ -616,9 +616,18 @@ async function finish(){
   render();scrollTo(0,0);
   sheet(`<h3>${a.editOf?'Gespeichert':'Stark, fertig!'}</h3><div class="kpis"><div><b>${dur(rec.endedAt-rec.startedAt)}</b><span>Dauer</span></div><div><b>${wsets(rec)}</b><span>Arbeitssätze</span></div><div><b>${fbig(toU(wvol(rec)))}</b><span>${U()} Volumen</span></div></div>${prs.length?`<h2 style="font-size:20px">${I.trophy} Neue Rekorde</h2><ul>${prs.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}<button class="btn p full" style="margin-top:16px" data-a="close">Schließen</button>`);
 }
+const MAXW=2*36e5;
+function autoFinish(){const a=S.active;if(!a||a.editOf||!(Date.now()-a.startedAt>=MAXW))return false;
+  const has=s=>s.done||[s.r,s.sec,s.km,s.min].some(v=>v!=null);
+  const items=a.items.map(it=>({exId:it.exId,note:it.note||'',sets:it.sets.filter(has).map(({done,pr,...s})=>s)})).filter(it=>it.sets.length);
+  put('workouts',a.id,{id:a.id,name:(a.name||'').trim()||'Training',startedAt:a.startedAt,endedAt:a.startedAt+MAXW,note:a.note||'',items,prs:0,auto:1});
+  S.active=null;S.timer=null;saveActive(true);clearTimeout(activeT);
+  if($('#sheet').classList.contains('show')){askRes=null;closeSheet()}
+  render();return true}
 function discard(force){S.active=null;S.timer=null;saveActive(true);closeSheet();render()}
 function startTimer(sec){if(!sec)return;S.timer={end:Date.now()+sec*1000,total:sec,beeped:false};saveLocal();tick()}
 function tick(){
+  if(S.active&&autoFinish())return;
   const el=$('#elapsed');if(el&&S.active)el.textContent=clock(Date.now()-S.active.startedAt);
   const T=$('#timer'),t=S.timer;
   if(!t){T.classList.remove('show');return}
